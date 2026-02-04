@@ -1,0 +1,46 @@
+1) Run
+
+D:\PaceLab\KneeMultiClass\KneeClassifier>python program1showimage_yes.py
+
+2) 
+D:\PaceLab\KneeMultiClass\KneeClassifier>python program4.py
+
+3)
+
+D:\PaceLab\KneeMultiClass\KneeClassifier>python program2findimageclass.py
+
+Give d1.png as input
+
+Again
+
+
+3)
+
+D:\PaceLab\KneeMultiClass\KneeClassifier>python program2findimageclass.py
+
+Give se3.png as input
+
+4) 
+
+
+D:\PaceLab\KneeMultiClass\KneeClassifier>python program3.py
+
+It will take more time to execute
+
+===============
+
+5)
+D:\PaceLab\KneeMultiClass\KneeClassifier\FlaskDeployedApp>Python app.py
+
+
+Open a browser and run 127.0.0.1:5000
+
+Home page will display
+Click Find Knee Disease Link
+Browse file from test_images
+It will show the disease type
+
+=====END=====
+
+
+
